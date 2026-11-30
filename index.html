@@ -1,0 +1,874 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ümid Yeri — Hər uşağın gələcəyə açılan qapısı</title>
+  <meta name="description" content="Ümid Yeri — hər bir uşağın təhlükəsizliyi, inkişafı və xoşbəxt gələcəyi üçün. Sosial müdafiə, reabilitasiya, təhsil, könüllülük və onlayn ianə.">
+  <meta name="theme-color" content="#b3394a">
+  <meta property="og:title" content="Ümid Yeri — Hər uşağın gələcəyə açılan qapısı">
+  <meta property="og:description" content="Küçələrin damı yoxdur, amma “Ümid Yeri” var! Birlikdə daha güclüyük.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+<base target="_blank">
+</head>
+<body>
+<a class="skip-link" href="#main" data-i18n="skip">Əsas məzmuna keç</a>
+
+<!-- ===================== SVG SPRITE ===================== -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="gSky1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fde7cf"/><stop offset="1" stop-color="#f6c28b"/></linearGradient>
+    <linearGradient id="gSky2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbe3e6"/><stop offset="1" stop-color="#f2b7bf"/></linearGradient>
+    <linearGradient id="gSky3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3f4f7"/><stop offset="1" stop-color="#f4cfd4"/></linearGradient>
+  <!-- </defs> -->
+
+  <!-- ikonlar -->
+  <symbol id="ic-heart" viewBox="0 0 24 24"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></symbol>
+  <symbol id="ic-home" viewBox="0 0 24 24"><path d="M3 11l9-8 9 8v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/></symbol>
+  <symbol id="ic-users" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+  <symbol id="ic-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></symbol>
+  <symbol id="ic-cart" viewBox="0 0 24 24"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.7 13.4a2 2 0 0 0 2 1.6h9.7a2 2 0 0 0 2-1.6L23 6H6"/></symbol>
+  <symbol id="ic-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></symbol>
+  <symbol id="ic-phone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></symbol>
+  <symbol id="ic-pin" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="ic-star" viewBox="0 0 24 24"><path d="m12 2 3.1 6.3 6.9 1-5 4.8 1.2 6.9L12 17.8 5.8 21l1.2-6.9-5-4.8 6.9-1z"/></symbol>
+  <symbol id="ic-link" viewBox="0 0 24 24"><path d="M15 7h3a5 5 0 0 1 0 10h-3M9 17H6A5 5 0 0 1 6 7h3M8 12h8"/></symbol>
+  <symbol id="ic-arrow" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></symbol>
+  <symbol id="ic-chev" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+  <symbol id="ic-left" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></symbol>
+  <symbol id="ic-right" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+  <symbol id="ic-menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+  <symbol id="ic-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+  <symbol id="ic-fb" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></symbol>
+  <symbol id="ic-ig" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></symbol>
+  <symbol id="ic-yt" viewBox="0 0 24 24"><path d="M22.5 6.4a2.8 2.8 0 0 0-2-2C18.8 4 12 4 12 4s-6.8 0-8.5.4a2.8 2.8 0 0 0-2 2C1 8.1 1 12 1 12s0 3.9.5 5.6a2.8 2.8 0 0 0 2 2C5.2 20 12 20 12 20s6.8 0 8.5-.4a2.8 2.8 0 0 0 2-2c.5-1.7.5-5.6.5-5.6s0-3.9-.5-5.6z"/><path d="m9.75 15 5.75-3-5.75-3z"/></symbol>
+  <symbol id="ic-tt" viewBox="0 0 24 24"><path d="M9 12a4 4 0 1 0 4 4V3a5 5 0 0 0 5 5"/></symbol>
+  <symbol id="ic-cal" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
+  <symbol id="ic-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></symbol>
+  <symbol id="ic-book" viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V2H6.5A2.5 2.5 0 0 0 4 4.5z"/><path d="M20 17v5H6.5a2.5 2.5 0 0 1 0-5"/></symbol>
+  <symbol id="ic-sprout" viewBox="0 0 24 24"><path d="M12 22V11M12 11C12 7 9 5 4 5c0 4 2 6 8 6zM12 14c0-3 2.5-5 8-5 0 3.500-2 5.500-8 5z"/></symbol>
+  <symbol id="ic-mega" viewBox="0 0 24 24"><path d="M3 11v2a1 1 0 0 0 1 1h3l8 5V5L7 10H4a1 1 0 0 0-1 1zM18.5 8.500a5 5 0 0 1 0 7"/></symbol>
+  <symbol id="ic-mic" viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M19 10a7 7 0 0 1-14 0M12 19v3"/></symbol>
+  <symbol id="ic-play" viewBox="0 0 24 24"><path d="M6 4v16l14-8z" fill="currentColor"/></symbol>
+  <symbol id="ic-download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></symbol>
+  <symbol id="ic-file" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6M8 13h8M8 17h5"/></symbol>
+  <symbol id="ic-quote" viewBox="0 0 24 24"><path d="M3 21c3 0 7-1 7-8V5a1 1 0 0 0-1-1H5a2 2 0 0 0-2 2v5a1 1 0 0 0 1 1h3M15 21c3 0 7-1 7-8V5a1 1 0 0 0-1-1h-4a2 2 0 0 0-2 2v5a1 1 0 0 0 1 1h3"/></symbol>
+  <symbol id="ic-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m8 12 3 3 5-6"/></symbol>
+  <symbol id="ic-up" viewBox="0 0 24 24"><path d="m18 15-6-6-6 6"/></symbol>
+  <symbol id="ic-gift" viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="4"/><path d="M12 8v13M19 12v9H5v-9M7.500 8a2.500 2.500 0 0 1 0-5C11 3 12 8 12 8s1-5 4.500-5a2.500 2.500 0 0 1 0 5"/></symbol>
+  <symbol id="ic-bulb" viewBox="0 0 24 24"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.700c.6.5 1 1.300 1 2.300h6c0-1 .4-1.800 1-2.300A7 7 0 0 0 12 2z"/></symbol>
+  <symbol id="ic-smile" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.500 2 4 2 4-2 4-2M9 9h.01M15 9h.01"/></symbol>
+  <symbol id="ic-ball" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m12 7 4 3-1.500 5h-5L8 10zM12 2v5M16 10l5-1.500M14.500 15l3 4M9.500 15l-3 4M8 10 3 8.500"/></symbol>
+  <symbol id="ic-brush" viewBox="0 0 24 24"><path d="M9.500 14.500 3 21M20 4l-9.500 9.500M14 6l4 4M9 15a3 3 0 0 0-3 3c0 1.500-1 2.500-3 3 5 1 9-1 9-6z"/></symbol>
+  <symbol id="ic-camera" viewBox="0 0 24 24"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></symbol>
+  <symbol id="ic-grad" viewBox="0 0 24 24"><path d="m22 10-10-5L2 10l10 5zM6 12v5c3 2.500 9 2.500 12 0v-5M22 10v6"/></symbol>
+  <symbol id="ic-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="ic-lock" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></symbol>
+  <symbol id="ic-news" viewBox="0 0 24 24"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2zm0 0a2 2 0 0 1-2-2v-9c0-1.100.9-2 2-2h2M18 14h-8M15 18h-5M10 6h8v4h-8z"/></symbol>
+
+  <!-- uşaq fiqurları -->
+  <symbol id="kid" viewBox="0 0 60 130" overflow="visible">
+    <rect x="12" y="92" width="14" height="36" rx="7" fill="var(--legs,#6d4b6e)"/>
+    <rect x="34" y="92" width="14" height="36" rx="7" fill="var(--legs,#6d4b6e)"/>
+    <rect x="6" y="40" width="48" height="62" rx="22" fill="var(--body,#b3394a)"/>
+    <circle cx="30" cy="24" r="19" fill="var(--skin,#f2c19b)"/>
+    <path d="M11 22c0-13 8-19 19-19s19 6 19 19c-6-3-10-8-12-12-4 6-14 11-26 12z" fill="var(--hair,#5a3a2a)"/>
+    <circle cx="23" cy="26" r="2" fill="#3a2a2a"/><circle cx="37" cy="26" r="2" fill="#3a2a2a"/>
+    <path d="M24 33q6 5 12 0" stroke="#b3394a" stroke-width="2.200" fill="none" stroke-linecap="round"/>
+  </symbol>
+
+  <!-- Səhnə 1: payız çölü, 3 uşaq -->
+  <symbol id="scene1" viewBox="0 0 600 520" preserveAspectRatio="xMidYMid slice">
+    <rect width="600" height="520" fill="url(#gSky1)"/>
+    <circle cx="470" cy="120" r="62" fill="#fff7e6" opacity=".9"/>
+    <circle cx="470" cy="120" r="96" fill="#fff7e6" opacity=".35"/>
+    <path d="M0 330c90-60 190-70 300-20s210 30 300-30v240H0z" fill="#e6a94e"/>
+    <path d="M0 390c120-50 220-40 320 0s190 20 280-20v150H0z" fill="#d98a35"/>
+    <path d="M0 450c140-30 260-20 380 10s150 10 220-8v68H0z" fill="#b8692a"/>
+    <g fill="#c4572f" opacity=".85"><circle cx="70" cy="260" r="46"/><circle cx="110" cy="285" r="34"/><circle cx="520" cy="300" r="40"/><circle cx="560" cy="320" r="28"/></g>
+    <g style="--skin:#f0bf98;--hair:#4a2f23;--body:#b3394a;--legs:#7a4b63"><use href="#kid" x="150" y="230" width="110" height="238"/></g>
+    <g style="--skin:#e8b088;--hair:#2e2220;--body:#f4d6d9;--legs:#8c5a6a"><use href="#kid" x="245" y="215" width="120" height="260"/></g>
+    <g style="--skin:#f5c8a4;--hair:#8a5a32;--body:#7e8aa8;--legs:#5a4a5e"><use href="#kid" x="352" y="238" width="104" height="226"/></g>
+    <path d="M232 305c18 10 28 8 40 0M342 305c18 10 26 8 40 0" stroke="var(--skin)" stroke-width="14" stroke-linecap="round" fill="none"/>
+    <g fill="#fff"><path class="float" d="M290 140c0-14 22-14 22 0 0-14 22-14 22 0 0 16-22 30-22 30s-22-14-22-30z" transform="translate(-10 0) scale(.9)"/>
+      <path class="float slow" d="M120 170c0-9 14-9 14 0 0-9 14-9 14 0 0 10-14 19-14 19s-14-9-14-19z"/>
+      <path class="float slow" d="M430 200c0-9 14-9 14 0 0-9 14-9 14 0 0 10-14 19-14 19s-14-9-14-19z"/></g>
+  </symbol>
+
+  <!-- Səhnə 2: ev və ailə -->
+  <symbol id="scene2" viewBox="0 0 600 520" preserveAspectRatio="xMidYMid slice">
+    <rect width="600" height="520" fill="url(#gSky2)"/>
+    <circle cx="110" cy="110" r="50" fill="#fff" opacity=".7"/>
+    <ellipse cx="460" cy="90" rx="70" ry="22" fill="#fff" opacity=".75"/><ellipse cx="500" cy="106" rx="50" ry="16" fill="#fff" opacity=".75"/>
+    <path d="M0 400c120-40 240-30 340 0s180 10 260-10v130H0z" fill="#cf7a86"/>
+    <path d="M0 450c140-20 280-10 420 10l180-10v70H0z" fill="#b3394a"/>
+    <g><rect x="190" y="220" width="220" height="170" rx="8" fill="#fff"/>
+      <path d="M170 228 300 120l130 108z" fill="#b3394a"/><path d="M170 228 300 120l130 108" fill="none" stroke="#8e2b3a" stroke-width="6" stroke-linejoin="round"/>
+      <rect x="270" y="300" width="60" height="90" rx="8" fill="#8e2b3a"/>
+      <rect x="212" y="258" width="46" height="46" rx="6" fill="#fde1e4"/><rect x="342" y="258" width="46" height="46" rx="6" fill="#fde1e4"/>
+      <path d="M300 205c0-12 18-12 18 0 0-12 18-12 18 0 0 14-18 26-18 26s-18-12-18-26z" transform="translate(-18 -8)" fill="#fff"/></g>
+    <g fill="#9bb089"><circle cx="90" cy="330" r="48"/><rect x="84" y="340" width="12" height="70" fill="#7a5a44"/><circle cx="520" cy="340" r="42"/><rect x="514" y="350" width="12" height="62" fill="#7a5a44"/></g>
+    <g style="--skin:#f0bf98;--hair:#4a2f23;--body:#fff;--legs:#8c5a6a"><use href="#kid" x="110" y="372" width="56" height="122"/></g>
+    <g style="--skin:#e8b088;--hair:#2e2220;--body:#f2c9cf;--legs:#8c5a6a"><use href="#kid" x="430" y="366" width="62" height="134"/></g>
+    <g style="--skin:#f5c8a4;--hair:#8a5a32;--body:#fff;--legs:#5a4a5e"><use href="#kid" x="470" y="392" width="46" height="100"/></g>
+    <path class="float" d="M70 200c0-11 17-11 17 0 0-11 17-11 17 0 0 12-17 22-17 22s-17-10-17-22z" fill="#fff"/>
+    <path class="float slow" d="M500 180c0-11 17-11 17 0 0-11 17-11 17 0 0 12-17 22-17 22s-17-10-17-22z" fill="#fff"/>
+  </symbol>
+
+  <!-- Səhnə 3: cücərti və könüllülər -->
+  <symbol id="scene3" viewBox="0 0 600 520" preserveAspectRatio="xMidYMid slice">
+    <rect width="600" height="520" fill="url(#gSky3)"/>
+    <circle cx="300" cy="260" r="190" fill="#fff" opacity=".6"/>
+    <circle cx="300" cy="260" r="130" fill="#fff" opacity=".7"/>
+    <path d="M0 430c120-30 240-20 330 5s190 10 270-12v97H0z" fill="#b3394a"/>
+    <path d="M190 440c30-40 90-50 110-50s80 10 110 50z" fill="#7a5a44"/>
+    <path d="M300 395V270" stroke="#5f8a4e" stroke-width="10" stroke-linecap="round"/>
+    <path d="M300 300c-10-50-60-70-110-60 6 50 50 70 110 60z" fill="#7aa95f"/>
+    <path d="M300 280c10-50 60-70 110-60-6 50-50 70-110 60z" fill="#93bf74"/>
+    <path d="M300 240c-6-40 14-70 0-96 20 20 40 50 0 96z" fill="#a7cf88"/>
+    <path class="float" d="m300 80 9 19 21 3-15 15 4 21-19-10-19 10 4-21-15-15 21-3z" fill="#b3394a"/>
+    <g style="--skin:#f0bf98;--hair:#4a2f23;--body:#b3394a;--legs:#6d4b6e"><use href="#kid" x="96" y="298" width="86" height="187"/></g>
+    <g style="--skin:#e8b088;--hair:#2e2220;--body:#8e2b3a;--legs:#5a4a5e"><use href="#kid" x="430" y="290" width="92" height="199"/></g>
+    <path class="float slow" d="M110 200c0-11 17-11 17 0 0-11 17-11 17 0 0 12-17 22-17 22s-17-10-17-22z" fill="#b3394a"/>
+    <path class="float" d="M470 190c0-9 14-9 14 0 0-9 14-9 14 0 0 10-14 19-14 19s-14-9-14-19z" fill="#f2c9cf"/>
+  </symbol>
+
+  <!-- Loqo -->
+  <symbol id="logo" viewBox="0 0 120 92">
+    <path d="M6 44 60 6l54 38" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M16 36v-8M104 36v-8" stroke="currentColor" stroke-width="0"/>
+    <g fill="currentColor">
+      <circle cx="34" cy="48" r="7"/><path d="M20 90V66a14 14 0 0 1 28 0v24z"/>
+      <circle cx="86" cy="48" r="7"/><path d="M72 90V66a14 14 0 0 1 28 0v24z"/>
+      <circle cx="60" cy="62" r="6"/><path d="M48 90V76a12 12 0 0 1 24 0v14z"/>
+    </g>
+    <path d="M47 27c0-6 9-6 9 0 0-6 9-6 9 0 0 7-9 12-9 12s-9-5-9-12z" fill="currentColor" transform="translate(-0.500 0)"/>
+    <path d="M30 62c0-4 6-4 6 0 0-4 6-4 6 0 0 4-6 8-6 8s-6-4-6-8z" fill="#fff" transform="translate(-6 8)"/>
+    <path d="M78 62c0-4 6-4 6 0 0-4 6-4 6 0 0 4-6 8-6 8s-6-4-6-8z" fill="#fff" transform="translate(4 8)"/>
+  </symbol>
+</svg>
+
+<!-- ===================== ÜST ZOLAQ ===================== -->
+<div class="topbar d-none d-lg-block">
+  <div class="container d-flex justify-content-between align-items-center py-2">
+    <div class="d-flex gap-4">
+      <a href="tel:+994120000000"><svg class="i"><use href="#ic-phone"/></svg> +994 12 000 00 00</a>
+      <a href="mailto:info@umidyeri.az"><svg class="i"><use href="#ic-mail"/></svg> info@umidyeri.az</a>
+    </div>
+    <div class="d-flex align-items-center gap-3">
+      <div class="social-mini" aria-label="Social">
+        <a href="#" aria-label="Facebook"><svg class="i"><use href="#ic-fb"/></svg></a>
+        <a href="#" aria-label="Instagram"><svg class="i"><use href="#ic-ig"/></svg></a>
+        <a href="#" aria-label="YouTube"><svg class="i"><use href="#ic-yt"/></svg></a>
+        <a href="#" aria-label="TikTok"><svg class="i"><use href="#ic-tt"/></svg></a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===================== HEADER ===================== -->
+<header class="site-header" id="siteHeader">
+  <nav class="navbar navbar-expand-xl">
+    <div class="container">
+      <a class="navbar-brand brand m-0" href="#home" aria-label="Ümid Yeri">
+        <svg viewBox="0 0 120 92" role="img" aria-hidden="true"><use href="#logo"/></svg>
+        <span class="brand-text"><b>Ümid Yeri</b><small data-i18n="tagline">Hər uşağın gələcəyə açılan qapısı</small></span>
+      </a>
+
+      <div class="d-flex align-items-center gap-2 ms-auto">
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" data-lang="az" class="active">AZ</button>
+          <button type="button" data-lang="en">EN</button>
+          <button type="button" data-lang="ru">RU</button>
+        </div>
+        <button class="icon-btn" type="button" data-bs-toggle="modal" data-bs-target="#searchModal" aria-label="Search"><svg class="i"><use href="#ic-search"/></svg></button>
+        <button class="icon-btn" type="button" data-bs-toggle="offcanvas" data-bs-target="#cartCanvas" aria-label="Cart"><svg class="i"><use href="#ic-cart"/></svg><span class="cart-count" id="cartCount">0</span></button>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Menu"><svg class="i" style="width:1.8em;height:1.8em"><use href="#ic-menu"/></svg></button>
+      </div>
+
+      <div class="collapse navbar-collapse justify-content-center w-100" id="mainNav">
+        <ul class="navbar-nav align-items-xl-center">
+          <li class="nav-item"><a class="nav-link home-pill" href="#home"><svg class="i"><use href="#ic-home"/></svg> <span data-i18n="nav.home">Ana səhifə</span></a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#about" role="button" data-bs-toggle="dropdown" aria-expanded="false" data-i18n="nav.about">Haqqımızda</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#about" data-tabgo="tab-history" data-i18n="about.t1">Tarixçə</a></li>
+              <li><a class="dropdown-item" href="#about" data-tabgo="tab-mission" data-i18n="about.t2">Missiya və məqsədlər</a></li>
+              <li><a class="dropdown-item" href="#about" data-tabgo="tab-values" data-i18n="about.t3">Prinsip və dəyərlər</a></li>
+              <li><a class="dropdown-item" href="#about" data-tabgo="tab-team" data-i18n="about.t4">Rəhbərlik və komanda</a></li>
+              <li><a class="dropdown-item" href="#about" data-tabgo="tab-legal" data-i18n="about.t5">Hüquqi məlumatlar</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="#activities" data-i18n="nav.activities">Fəaliyyətimiz</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects" data-i18n="nav.projects">Layihələrimiz</a></li>
+          <li class="nav-item"><a class="nav-link" href="#results" data-i18n="nav.results">Nəticələrimiz</a></li>
+          <li class="nav-item"><a class="nav-link" href="#partners" data-i18n="nav.partners">Tərəfdaşlarımız</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#media" role="button" data-bs-toggle="dropdown" aria-expanded="false" data-i18n="nav.media">Media</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#media" data-tabgo="m-news" data-i18n="media.t1">Xəbərlər və elanlar</a></li>
+              <li><a class="dropdown-item" href="#media" data-tabgo="m-photo" data-i18n="media.t2">Fotoqalereya</a></li>
+              <li><a class="dropdown-item" href="#media" data-tabgo="m-video" data-i18n="media.t3">Video materiallar</a></li>
+              <li><a class="dropdown-item" href="#media" data-tabgo="m-press" data-i18n="media.t4">Müsahibələr və mətbuat</a></li>
+              <li><a class="dropdown-item" href="#media" data-tabgo="m-pub" data-i18n="media.t5">Nəşrlər və təqdimatlar</a></li>
+            </ul>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#rubrics" role="button" data-bs-toggle="dropdown" aria-expanded="false" data-i18n="nav.rubrics">Sərbəst rubrikalar</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#rubrics" data-i18n="r1">Ana sözü</a></li>
+              <li><a class="dropdown-item" href="#rubrics" data-i18n="r2">Sosial işçi köşəsi</a></li>
+              <li><a class="dropdown-item" href="#rubrics" data-i18n="r3">Psixoloq köşəsi</a></li>
+              <li><a class="dropdown-item" href="#rubrics" data-i18n="r4">Pedaqoq köşəsi</a></li>
+              <li><a class="dropdown-item" href="#rubrics" data-i18n="r5">Uşaqların səsi</a></li>
+              <li><a class="dropdown-item" href="#rubrics" data-i18n="r6">Həyat hekayələri</a></li>
+              <li><a class="dropdown-item" href="#rubrics" data-i18n="r7">Cəmiyyətə açıq söz</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="#contact" data-i18n="nav.contact">Əlaqə</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<main id="main">
+
+<!-- ===================== HERO KARUSEL ===================== -->
+<section class="hero" id="home" aria-label="Hero">
+  <div class="container">
+    <div class="hero-card">
+      <div id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="6500" data-bs-pause="hover">
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="1"></button>
+          <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1" aria-label="2"></button>
+          <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2" aria-label="3"></button>
+        </div>
+        <div class="carousel-inner">
+          <!-- Slayd 1 -->
+          <div class="carousel-item active">
+            <div class="hero-slide">
+              <div class="hero-copy">
+                <span class="hero-eyebrow"><svg class="i i-fill"><use href="#ic-heart"/></svg> <span data-i18n="hero.e1">Hər uşaq qayğıya layiqdir</span></span>
+                <h1 class="hero-title" data-i18n="hero.h1">Küçələrin damı yoxdur, amma <em>“Ümid Yeri”</em> var!</h1>
+                <p class="lead" data-i18n="hero.p1">Ümid Yeri – hər bir uşağın təhlükəsizliyi, inkişafı və xoşbəxt gələcəyi üçün.</p>
+                <a href="#about" class="btn btn-red btn-lg"><span data-i18n="more">Daha çox oxu</span> <svg class="i i-arrow"><use href="#ic-arrow"/></svg></a>
+              </div>
+              <div class="hero-art">
+                <div class="media-art"><svg><use href="#scene1"/></svg><div class="photo" style="--photo:url('assets/img/hero-1.jpg')"></div></div>
+                <div class="script-note"><svg class="i i-fill"><use href="#ic-heart"/></svg><span data-i18n="hero.note">Birlikdə<br>daha güclüyük!</span></div>
+              </div>
+            </div>
+          </div>
+          <!-- Slayd 2 -->
+          <div class="carousel-item">
+            <div class="hero-slide">
+              <div class="hero-copy">
+                <span class="hero-eyebrow"><svg class="i"><use href="#ic-home"/></svg> <span data-i18n="hero.e2">Təhlükəsiz ev</span></span>
+                <h2 class="hero-title" data-i18n="hero.h2">Hər uşaq üçün <em>isti ev</em>, sevgi və təhlükəsizlik</h2>
+                <p class="lead" data-i18n="hero.p2">Sosial müdafiə, psixoloji dəstək və gündəlik qayğı – uşağın ilk addımdan müstəqil həyata qədər yanındayıq.</p>
+                <a href="#journey" class="btn btn-red btn-lg"><span data-i18n="hero.b2">Uşağın inkişaf yolu</span> <svg class="i i-arrow"><use href="#ic-arrow"/></svg></a>
+              </div>
+              <div class="hero-art">
+                <div class="media-art"><svg><use href="#scene2"/></svg><div class="photo" style="--photo:url('assets/img/hero-2.jpg')"></div></div>
+              </div>
+            </div>
+          </div>
+          <!-- Slayd 3 -->
+          <div class="carousel-item">
+            <div class="hero-slide">
+              <div class="hero-copy">
+                <span class="hero-eyebrow"><svg class="i"><use href="#ic-sprout"/></svg> <span data-i18n="hero.e3">Sən də dəstək ola bilərsən</span></span>
+                <h2 class="hero-title" data-i18n="hero.h3">Kiçik addım – <em>böyük dəyişiklik</em></h2>
+                <p class="lead" data-i18n="hero.p3">İanə et, könüllü ol və ya “Ümid Yeri Dostu” kartı al – hər dəstək bir uşağın gələcəyini işıqlandırır.</p>
+                <a href="#donate" class="btn btn-red btn-lg"><span data-i18n="hero.b3">İndi dəstək ol</span> <svg class="i i-arrow"><use href="#ic-arrow"/></svg></a>
+              </div>
+              <div class="hero-art">
+                <div class="media-art"><svg><use href="#scene3"/></svg><div class="photo" style="--photo:url('assets/img/hero-3.jpg')"></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev" aria-label="Prev"><span class="ctrl"><svg class="i"><use href="#ic-left"/></svg></span></button>
+        <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next" aria-label="Next"><span class="ctrl"><svg class="i"><use href="#ic-right"/></svg></span></button>
+      </div>
+    </div>
+
+    <!-- CTA -->
+    <div class="row g-3 cta-row">
+      <div class="col-md-4"><a href="#results" class="cta-card cta-red text-decoration-none">
+        <span class="cta-ico"><svg class="i i-fill"><use href="#ic-heart"/></svg></span>
+        <span><small data-i18n="cta.1s">Dəstək olunan uşaqlar</small><strong data-count="10000" data-sep=" ">10 000</strong></span></a></div>
+      <div class="col-md-4"><a href="#shop" class="cta-card cta-soft text-decoration-none">
+        <span class="cta-ico"><svg class="i"><use href="#ic-cart"/></svg></span>
+        <span><strong class="sm" data-i18n="cta.2">Onlayn mağaza</strong><small data-i18n="cta.2s">Xeyriyyə məhsulları</small></span></a></div>
+      <div class="col-md-4"><a href="#join" data-jointab="join-card" class="cta-card cta-red text-decoration-none">
+        <span class="cta-ico"><svg class="i"><use href="#ic-users"/></svg></span>
+        <span><strong class="sm" data-i18n="cta.3">Ümid Yeri Dostu ol</strong><small data-i18n="cta.3s">Dəstəkçilərimiz sırasına qoşulun</small></span></a></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== STATİSTİKA ===================== -->
+<section class="stats" aria-label="Stats">
+  <div class="container">
+    <div class="row g-3 text-start">
+      <div class="col-6 col-lg-3 reveal"><div class="stat"><svg class="i s-ico"><use href="#ic-users"/></svg><div><b data-count="3000" data-suffix="+">3000+</b><span data-i18n="st1">Dəstək göstərilən uşaq</span></div></div></div>
+      <div class="col-6 col-lg-3 reveal d1"><div class="stat"><svg class="i s-ico"><use href="#ic-home"/></svg><div><b data-count="30" data-suffix="+">30</b><span data-i18n="st2">İllik fəaliyyət təcrübəsi</span></div></div></div>
+      <div class="col-6 col-lg-3 reveal d2"><div class="stat"><svg class="i s-ico"><use href="#ic-link"/></svg><div><b data-count="100" data-suffix="+">100+</b><span data-i18n="st3">Tərəfdaş</span></div></div></div>
+      <div class="col-6 col-lg-3 reveal d3"><div class="stat"><svg class="i s-ico"><use href="#ic-star"/></svg><div><b data-count="50" data-suffix="+">50+</b><span data-i18n="st4">Uğurlu layihə</span></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== HAQQIMIZDA ===================== -->
+<section class="section" id="about">
+  <div class="container">
+    <div class="row g-4 g-lg-5 align-items-center">
+      <div class="col-lg-5 reveal">
+        <div class="about-art">
+          <div class="media-art"><svg><use href="#scene2"/></svg><div class="photo" style="--photo:url('assets/img/about.jpg')"></div></div>
+          <div class="about-badge"><b>30+</b><small data-i18n="about.badge">il uşaqların<br>xidmətində</small></div>
+        </div>
+      </div>
+      <div class="col-lg-7 reveal d1">
+        <div class="sec-head left mb-4">
+          <span class="kicker" data-i18n="nav.about">Haqqımızda</span>
+          <h2 data-i18n="about.h">Hər uşağın gələcəyə açılan qapısı</h2>
+          <p data-i18n="about.p">Ümid Yeri – uşaqların sosial müdafiəsi, reabilitasiyası, təhsili və cəmiyyətə inteqrasiyası üçün çalışan təşkilatdır. Biz hər uşağın təhlükəsiz böyümək, inkişaf etmək və xoşbəxt gələcək qurmaq hüququna inanırıq.</p>
+        </div>
+        <ul class="nav nav-pills-x" id="aboutTabs" role="tablist">
+          <li><button class="nav-link active" data-bs-toggle="pill" data-bs-target="#tab-history" type="button" data-i18n="about.t1">Tarixçə</button></li>
+          <li><button class="nav-link" data-bs-toggle="pill" data-bs-target="#tab-mission" type="button" data-i18n="about.t2">Missiya və məqsədlər</button></li>
+          <li><button class="nav-link" data-bs-toggle="pill" data-bs-target="#tab-values" type="button" data-i18n="about.t3">Prinsip və dəyərlər</button></li>
+          <li><button class="nav-link" data-bs-toggle="pill" data-bs-target="#tab-team" type="button" data-i18n="about.t4">Rəhbərlik və komanda</button></li>
+          <li><button class="nav-link" data-bs-toggle="pill" data-bs-target="#tab-legal" type="button" data-i18n="about.t5">Hüquqi məlumatlar</button></li>
+        </ul>
+        <div class="tab-content tab-body">
+          <div class="tab-pane fade show active" id="tab-history">
+            <ul class="timeline">
+              <li><b data-i18n="h1y">Başlanğıc</b> — <span data-i18n="h1t">Təşkilat ilk uşaqlara sığınacaq və qayğı göstərməklə fəaliyyətə başladı.</span></li>
+              <li><b data-i18n="h2y">İnkişaf</b> — <span data-i18n="h2t">Reabilitasiya, təhsil və psixoloji dəstək proqramları genişləndirildi.</span></li>
+              <li><b data-i18n="h3y">Tərəfdaşlıq</b> — <span data-i18n="h3t">Dövlət qurumları, fondlar və beynəlxalq təşkilatlarla əməkdaşlıq quruldu.</span></li>
+              <li><b data-i18n="h4y">Bu gün</b> — <span data-i18n="h4t">Rəqəmsal platforma, onlayn dəstək və yeni layihələrlə gələcəyə addımlayırıq.</span></li>
+            </ul>
+          </div>
+          <div class="tab-pane fade" id="tab-mission">
+            <p class="fw-semibold" data-i18n="mis.p">Missiyamız – risk altındakı uşaqlara təhlükəsiz mühit, peşəkar dəstək və müstəqil həyata hazırlıq imkanı yaratmaqdır.</p>
+            <ul class="check-list">
+              <li><svg class="i"><use href="#ic-check"/></svg><span data-i18n="mis.1">Uşaqların hüquqlarının qorunması və təhlükəsizliyinin təmin edilməsi</span></li>
+              <li><svg class="i"><use href="#ic-check"/></svg><span data-i18n="mis.2">Hər uşağın fərdi inkişaf planının hazırlanması</span></li>
+              <li><svg class="i"><use href="#ic-check"/></svg><span data-i18n="mis.3">Ailə ilə iş və reinteqrasiyanın dəstəklənməsi</span></li>
+              <li><svg class="i"><use href="#ic-check"/></svg><span data-i18n="mis.4">Cəmiyyətdə məsuliyyət və həmrəylik mədəniyyətinin formalaşdırılması</span></li>
+            </ul>
+          </div>
+          <div class="tab-pane fade" id="tab-values">
+            <div class="row g-3">
+              <div class="col-sm-6"><div class="d-flex gap-3"><span class="ico-badge" style="width:46px;height:46px;font-size:1.2rem"><svg class="i"><use href="#ic-heart"/></svg></span><div><b data-i18n="v1">Qayğı</b><div class="text-secondary small" data-i18n="v1t">Hər uşağa sevgi və hörmətlə yanaşırıq</div></div></div></div>
+              <div class="col-sm-6"><div class="d-flex gap-3"><span class="ico-badge" style="width:46px;height:46px;font-size:1.2rem"><svg class="i"><use href="#ic-shield"/></svg></span><div><b data-i18n="v2">Təhlükəsizlik</b><div class="text-secondary small" data-i18n="v2t">Uşağın müdafiəsi prioritetimizdir</div></div></div></div>
+              <div class="col-sm-6"><div class="d-flex gap-3"><span class="ico-badge" style="width:46px;height:46px;font-size:1.2rem"><svg class="i"><use href="#ic-link"/></svg></span><div><b data-i18n="v3">Şəffaflıq</b><div class="text-secondary small" data-i18n="v3t">Hesabatlarımız hamı üçün açıqdır</div></div></div></div>
+              <div class="col-sm-6"><div class="d-flex gap-3"><span class="ico-badge" style="width:46px;height:46px;font-size:1.2rem"><svg class="i"><use href="#ic-users"/></svg></span><div><b data-i18n="v4">Həmrəylik</b><div class="text-secondary small" data-i18n="v4t">Birlikdə daha güclüyük</div></div></div></div>
+            </div>
+          </div>
+          <div class="tab-pane fade" id="tab-team">
+            <div class="row g-3">
+              <div class="col-6 col-md-3"><div class="team-card"><div class="avatar"><svg class="i"><use href="#ic-smile"/></svg></div><b data-i18n="tm1">Rəhbər</b><div class="small text-secondary" data-i18n="tm1s">Təşkilatın direktoru</div></div></div>
+              <div class="col-6 col-md-3"><div class="team-card"><div class="avatar"><svg class="i"><use href="#ic-smile"/></svg></div><b data-i18n="tm2">Sosial işçi</b><div class="small text-secondary" data-i18n="tm2s">Sosial xidmətlər</div></div></div>
+              <div class="col-6 col-md-3"><div class="team-card"><div class="avatar"><svg class="i"><use href="#ic-smile"/></svg></div><b data-i18n="tm3">Psixoloq</b><div class="small text-secondary" data-i18n="tm3s">Psixoloji dəstək</div></div></div>
+              <div class="col-6 col-md-3"><div class="team-card"><div class="avatar"><svg class="i"><use href="#ic-smile"/></svg></div><b data-i18n="tm4">Pedaqoq</b><div class="small text-secondary" data-i18n="tm4s">Təhsil və inkişaf</div></div></div>
+            </div>
+          </div>
+          <div class="tab-pane fade" id="tab-legal">
+            <ul class="list-x mb-0">
+              <li><span class="ico-badge"><svg class="i"><use href="#ic-file"/></svg></span><div><b data-i18n="lg1">Nizamnamə</b><small data-i18n="lg1s">Təşkilatın təsis sənədi</small></div></li>
+              <li><span class="ico-badge"><svg class="i"><use href="#ic-file"/></svg></span><div><b data-i18n="lg2">Dövlət qeydiyyatı</b><small data-i18n="lg2s">Qeydiyyat şəhadətnaməsi və məlumatlar</small></div></li>
+              <li><span class="ico-badge"><svg class="i"><use href="#ic-lock"/></svg></span><div><b data-i18n="lg3">Məxfilik siyasəti</b><small data-i18n="lg3s">Şəxsi məlumatların qorunması</small></div></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FƏALİYYƏTİMİZ ===================== -->
+<section class="section alt" id="activities">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="kicker" data-i18n="nav.activities">Fəaliyyətimiz</span>
+      <h2 data-i18n="act.h">Hər uşaq üçün hərtərəfli dəstək</h2>
+      <p data-i18n="act.p">Uşağın ehtiyaclarına uyğun 8 əsas istiqamətdə peşəkar komanda ilə çalışırıq.</p>
+    </div>
+    <div class="row g-4">
+      <div class="col-sm-6 col-lg-3 reveal"><div class="card-x act-card position-relative"><span class="act-num">01</span><span class="ico-badge"><svg class="i"><use href="#ic-shield"/></svg></span><h3 data-i18n="a1">Uşaqların sosial müdafiəsi</h3><p data-i18n="a1t">Hüquqların qorunması və risk altındakı uşaqlara təcili yardım.</p></div></div>
+      <div class="col-sm-6 col-lg-3 reveal d1"><div class="card-x act-card position-relative"><span class="act-num">02</span><span class="ico-badge"><svg class="i"><use href="#ic-heart"/></svg></span><h3 data-i18n="a2">Sosial reabilitasiya və psixoloji dəstək</h3><p data-i18n="a2t">Travmadan sonra sağalma və emosional dayaq.</p></div></div>
+      <div class="col-sm-6 col-lg-3 reveal d2"><div class="card-x act-card position-relative"><span class="act-num">03</span><span class="ico-badge"><svg class="i"><use href="#ic-grad"/></svg></span><h3 data-i18n="a3">Təhsil və fərdi inkişaf</h3><p data-i18n="a3t">Məktəbə hazırlıq, əlavə dərslər və bacarıqların inkişafı.</p></div></div>
+      <div class="col-sm-6 col-lg-3 reveal d3"><div class="card-x act-card position-relative"><span class="act-num">04</span><span class="ico-badge"><svg class="i"><use href="#ic-users"/></svg></span><h3 data-i18n="a4">Sosial adaptasiya və inteqrasiya</h3><p data-i18n="a4t">Cəmiyyətə sağlam və təhlükəsiz qoşulma.</p></div></div>
+      <div class="col-sm-6 col-lg-3 reveal"><div class="card-x act-card position-relative"><span class="act-num">05</span><span class="ico-badge"><svg class="i"><use href="#ic-home"/></svg></span><h3 data-i18n="a5">Ailə ilə iş və reinteqrasiya</h3><p data-i18n="a5t">Ailə mühitinin bərpası və uşağın ailəyə qayıdışı.</p></div></div>
+      <div class="col-sm-6 col-lg-3 reveal d1"><div class="card-x act-card position-relative"><span class="act-num">06</span><span class="ico-badge"><svg class="i"><use href="#ic-smile"/></svg></span><h3 data-i18n="a6">Günərzi qayğı xidmətləri</h3><p data-i18n="a6t">Gün ərzində qidalanma, qayğı və təhlükəsiz mühit.</p></div></div>
+      <div class="col-sm-6 col-lg-3 reveal d2"><div class="card-x act-card position-relative"><span class="act-num">07</span><span class="ico-badge"><svg class="i"><use href="#ic-ball"/></svg></span><h3 data-i18n="a7">Yaradıcılıq və idman</h3><p data-i18n="a7t">Rəsm, musiqi, idman – istedadların üzə çıxması.</p></div></div>
+      <div class="col-sm-6 col-lg-3 reveal d3"><div class="card-x act-card position-relative"><span class="act-num">08</span><span class="ico-badge"><svg class="i"><use href="#ic-sprout"/></svg></span><h3 data-i18n="a8">Müstəqil həyata hazırlıq</h3><p data-i18n="a8t">Gündəlik həyat bacarıqları, peşə və karyera istiqaməti.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== UŞAĞIN İNKİŞAF YOLU ===================== -->
+<section class="section journey" id="journey">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="kicker" data-i18n="j.k">Sosial iş modeli</span>
+      <h2 data-i18n="j.h">Uşağın inkişaf yolu</h2>
+      <p data-i18n="j.p">Hər uşaq üçün mərhələli dəstək: sosial müdafiədən müstəqil həyata qədər.</p>
+    </div>
+    <div class="row g-4 g-lg-5 align-items-center">
+      <div class="col-lg-9 reveal">
+        <div class="steps" id="steps" role="tablist"></div>
+        <div class="step-panel" id="stepPanel" aria-live="polite"></div>
+        <div class="progress-x" aria-hidden="true"><i id="stepProgress" style="width:16%"></i></div>
+        <div class="d-flex justify-content-between mt-3">
+          <button class="btn btn-outline-red btn-sm" id="stepPrev" type="button"><svg class="i"><use href="#ic-left"/></svg> <span data-i18n="prev">Geri</span></button>
+          <button class="btn btn-red btn-sm" id="stepNext" type="button"><span data-i18n="next">İrəli</span> <svg class="i"><use href="#ic-right"/></svg></button>
+        </div>
+      </div>
+      <div class="col-lg-3 text-center d-none d-lg-block reveal d1">
+        <svg class="journey-kid float" viewBox="0 0 200 260" aria-hidden="true">
+          <circle cx="100" cy="130" r="95" fill="#fff"/>
+          <path d="M150 70 128 118" stroke="#f0bf98" stroke-width="12" stroke-linecap="round"/>
+          <path class="float slow" d="m158 28 6 13 14 2-10 10 3 14-13-7-13 7 3-14-10-10 14-2z" fill="#b3394a"/>
+          <g style="--skin:#f0bf98;--hair:#4a2f23;--body:#b3394a;--legs:#6d4b6e"><use href="#kid" x="62" y="76" width="92" height="199"/></g>
+        </svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== LAYİHƏLƏR ===================== -->
+<section class="section" id="projects">
+  <div class="container">
+    <div class="d-flex flex-wrap justify-content-between align-items-end gap-3 mb-4 reveal">
+      <div class="sec-head left mb-0">
+        <span class="kicker" data-i18n="nav.projects">Layihələrimiz</span>
+        <h2 class="mb-0" data-i18n="p.h">Dəyişiklik yaradan layihələr</h2>
+      </div>
+      <ul class="nav nav-pills-x mb-0" id="projFilter">
+        <li><button class="nav-link active" data-filter="all" type="button" data-i18n="p.all">Hamısı</button></li>
+        <li><button class="nav-link" data-filter="done" type="button" data-i18n="p.done">Həyata keçirilmiş</button></li>
+        <li><button class="nav-link" data-filter="going" type="button" data-i18n="p.going">Davam edən</button></li>
+        <li><button class="nav-link" data-filter="new" type="button" data-i18n="p.new">Yeni</button></li>
+      </ul>
+    </div>
+    <div class="row g-4" id="projGrid">
+      <div class="col-md-6 col-lg-4 proj-item" data-cat="going"><article class="card-x proj-card"><div class="thumb"><span class="chip" data-i18n="p.going">Davam edən</span><div class="media-art" data-tile="sprout" data-c="1"></div></div><div class="body"><h3 data-i18n="pr1">Yaşıl gələcək üçün</h3><p data-i18n="pr1t">Uşaqlarla birgə əkin və ekoloji maarifləndirmə proqramı.</p><a class="link-more" href="#contact"><span data-i18n="more2">Ətraflı</span> <svg class="i i-arrow"><use href="#ic-arrow"/></svg></a></div></article></div>
+      <div class="col-md-6 col-lg-4 proj-item" data-cat="done"><article class="card-x proj-card"><div class="thumb"><span class="chip" data-i18n="p.done">Həyata keçirilmiş</span><div class="media-art" data-tile="book" data-c="2"></div></div><div class="body"><h3 data-i18n="pr2">Hər uşağa kitab</h3><p data-i18n="pr2t">Kitabxana və oxu vərdişlərinin formalaşdırılması layihəsi.</p><a class="link-more" href="#contact"><span data-i18n="more2">Ətraflı</span> <svg class="i i-arrow"><use href="#ic-arrow"/></svg></a></div></article></div>
+      <div class="col-md-6 col-lg-4 proj-item" data-cat="new"><article class="card-x proj-card"><div class="thumb"><span class="chip" data-i18n="p.new">Yeni</span><div class="media-art" data-tile="mic" data-c="3"></div></div><div class="body"><h3 data-i18n="pr3">Ümid Media</h3><p data-i18n="pr3t">Uşaqların yaradıcılığı, videolar, müsahibələr və uşaq radiosu.</p><a class="link-more" href="#contact"><span data-i18n="more2">Ətraflı</span> <svg class="i i-arrow"><use href="#ic-arrow"/></svg></a></div></article></div>
+      <div class="col-md-6 col-lg-4 proj-item" data-cat="going"><article class="card-x proj-card"><div class="thumb"><span class="chip" data-i18n="p.going">Davam edən</span><div class="media-art" data-tile="ball" data-c="4"></div></div><div class="body"><h3 data-i18n="pr4">İdman – sağlam gələcək</h3><p data-i18n="pr4t">Komanda idmanı və sağlam həyat tərzi təlimləri.</p><a class="link-more" href="#contact"><span data-i18n="more2">Ətraflı</span> <svg class="i i-arrow"><use href="#ic-arrow"/></svg></a></div></article></div>
+      <div class="col-md-6 col-lg-4 proj-item" data-cat="new"><article class="card-x proj-card"><div class="thumb"><span class="chip" data-i18n="p.new">Yeni</span><div class="media-art" data-tile="grad" data-c="1"></div></div><div class="body"><h3 data-i18n="pr5">Ümid Məzunları</h3><p data-i18n="pr5t">Sığınacaqdan ayrılmış gənclərin sosial inteqrasiyası və dəstəklənməsi.</p><a class="link-more" href="#contact"><span data-i18n="more2">Ətraflı</span> <svg class="i i-arrow"><use href="#ic-arrow"/></svg></a></div></article></div>
+      <div class="col-md-6 col-lg-4 proj-item" data-cat="done"><article class="card-x proj-card"><div class="thumb"><span class="chip" data-i18n="p.done">Həyata keçirilmiş</span><div class="media-art" data-tile="brush" data-c="2"></div></div><div class="body"><h3 data-i18n="pr6">Rəngli dünyam</h3><p data-i18n="pr6t">Rəsm və əl işləri emalatxanaları, uşaqların sərgisi.</p><a class="link-more" href="#contact"><span data-i18n="more2">Ətraflı</span> <svg class="i i-arrow"><use href="#ic-arrow"/></svg></a></div></article></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== NƏTİCƏLƏR + HESABAT ===================== -->
+<section class="section alt" id="results">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="kicker" data-i18n="nav.results">Nəticələrimiz</span>
+      <h2 data-i18n="res.h">Rəqəmlərlə fəaliyyətimiz</h2>
+      <p data-i18n="res.p">Şəffaflıq bizim üçün prinsipdir. Statistikamız və hesabatlarımız hamı üçün açıqdır.</p>
+    </div>
+    <div class="row g-4">
+      <div class="col-lg-5 reveal">
+        <div class="result-box">
+          <h3 data-i18n="res.box">Bu günə qədər</h3>
+          <p data-i18n="res.boxp">Hər rəqəmin arxasında bir uşaq, bir həyat hekayəsi və yeni bir başlanğıc var.</p>
+          <div class="row g-4 mt-1">
+            <div class="col-6 r-num"><b data-count="10000" data-sep=" ">10 000</b><span data-i18n="res.n1">dəstək olunan uşaq</span></div>
+            <div class="col-6 r-num"><b data-count="3000" data-suffix="+">3000+</b><span data-i18n="res.n2">sığınacaqda qayğı alan</span></div>
+            <div class="col-6 r-num"><b data-count="100" data-suffix="+">100+</b><span data-i18n="res.n3">tərəfdaş təşkilat</span></div>
+            <div class="col-6 r-num"><b data-count="50" data-suffix="+">50+</b><span data-i18n="res.n4">uğurlu layihə</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-7 reveal d1">
+        <div class="card-x p-4 bars" id="bars">
+          <h3 class="h5 mb-4" data-i18n="res.ach">Sosial nəticələr və nailiyyətlər</h3>
+          <div class="bar-row"><div class="lbl"><span data-i18n="b1">Təhsilə cəlb olunma</span><span>92%</span></div><div class="track"><i data-w="92"></i></div></div>
+          <div class="bar-row"><div class="lbl"><span data-i18n="b2">Psixoloji reabilitasiya</span><span>88%</span></div><div class="track"><i data-w="88"></i></div></div>
+          <div class="bar-row"><div class="lbl"><span data-i18n="b3">Ailəyə reinteqrasiya</span><span>76%</span></div><div class="track"><i data-w="76"></i></div></div>
+          <div class="bar-row mb-0"><div class="lbl"><span data-i18n="b4">Müstəqil həyata hazırlıq</span><span>81%</span></div><div class="track"><i data-w="81"></i></div></div>
+          <p class="small text-secondary mt-3 mb-0" data-i18n="res.note">* Göstəricilər nümunə məqsədilə verilib, admin paneldən yenilənəcək.</p>
+        </div>
+      </div>
+      <div class="col-12 reveal">
+        <div class="d-flex justify-content-between align-items-end flex-wrap gap-2 mt-4 mb-3">
+          <div><h3 class="h4 mb-1" data-i18n="rep.h">Aylıq hesabatlar</h3><span class="text-secondary" data-i18n="rep.p">Şəffaflıq üçün hər ay fəaliyyət hesabatı təqdim olunur.</span></div>
+          <span class="badge rounded-pill text-bg-light border" data-i18n="rep.b">PDF formatında yükləyin</span>
+        </div>
+        <div class="row g-3" id="reports"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== TƏRƏFDAŞLAR ===================== -->
+<section class="section" id="partners">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="kicker" data-i18n="nav.partners">Tərəfdaşlarımız</span>
+      <h2 data-i18n="par.h">Birlikdə daha güclüyük</h2>
+      <p data-i18n="par.p">Dövlət qurumları, beynəlxalq təşkilatlar, şirkətlər, fondlar və QHT-lərlə əməkdaşlıq edirik.</p>
+    </div>
+    <div class="marquee reveal"><div class="marquee-track" id="partnerTrack"></div></div>
+    <div class="text-center mt-4"><a href="#join" data-jointab="join-partner" class="btn btn-outline-red"><span data-i18n="par.b">Tərəfdaş ol</span> <svg class="i i-arrow"><use href="#ic-arrow"/></svg></a></div>
+  </div>
+</section>
+
+<!-- ===================== MEDİA ===================== -->
+<section class="section alt" id="media">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="kicker" data-i18n="nav.media">Media</span>
+      <h2 data-i18n="media.h">Xəbərlər, foto və video</h2>
+      <p data-i18n="media.p">Ən son yeniliklər, tədbirlər və uşaqların yaradıcılığı.</p>
+    </div>
+    <ul class="nav nav-pills-x media-tabs mb-4" id="mediaTabs">
+      <li><button class="nav-link active" data-bs-toggle="pill" data-bs-target="#m-news" type="button" data-i18n="media.t1">Xəbərlər və elanlar</button></li>
+      <li><button class="nav-link" data-bs-toggle="pill" data-bs-target="#m-photo" type="button" data-i18n="media.t2">Fotoqalereya</button></li>
+      <li><button class="nav-link" data-bs-toggle="pill" data-bs-target="#m-video" type="button" data-i18n="media.t3">Video materiallar</button></li>
+      <li><button class="nav-link" data-bs-toggle="pill" data-bs-target="#m-press" type="button" data-i18n="media.t4">Müsahibələr və mətbuat</button></li>
+      <li><button class="nav-link" data-bs-toggle="pill" data-bs-target="#m-pub" type="button" data-i18n="media.t5">Nəşrlər və təqdimatlar</button></li>
+    </ul>
+    <div class="tab-content">
+      <!-- Xəbərlər: karusel -->
+      <div class="tab-pane fade show active" id="m-news">
+        <div id="newsCarousel" class="carousel slide">
+          <div class="carousel-inner" id="newsInner"></div>
+          <div class="d-flex justify-content-center align-items-center gap-3 mt-4">
+            <button class="icon-btn" type="button" data-bs-target="#newsCarousel" data-bs-slide="prev" aria-label="Prev"><svg class="i"><use href="#ic-left"/></svg></button>
+            <div class="carousel-indicators position-static m-0" id="newsDots"></div>
+            <button class="icon-btn" type="button" data-bs-target="#newsCarousel" data-bs-slide="next" aria-label="Next"><svg class="i"><use href="#ic-right"/></svg></button>
+          </div>
+        </div>
+      </div>
+      <!-- Foto -->
+      <div class="tab-pane fade" id="m-photo">
+        <div class="gallery">
+          <div class="g" data-light="kids"><div class="media-art" data-tile="smile" data-c="1"></div></div>
+          <div class="g" data-light="book"><div class="media-art" data-tile="book" data-c="2"></div></div>
+          <div class="g" data-light="ball"><div class="media-art" data-tile="ball" data-c="3"></div></div>
+          <div class="g" data-light="brush"><div class="media-art" data-tile="brush" data-c="4"></div></div>
+          <div class="g" data-light="sprout"><div class="media-art" data-tile="sprout" data-c="1"></div></div>
+          <div class="g" data-light="home"><div class="media-art" data-tile="home" data-c="2"></div></div>
+          <div class="g" data-light="star"><div class="media-art" data-tile="star" data-c="3"></div></div>
+          <div class="g" data-light="gift"><div class="media-art" data-tile="gift" data-c="4"></div></div>
+        </div>
+      </div>
+      <!-- Video -->
+      <div class="tab-pane fade" id="m-video">
+        <div class="row g-4">
+          <div class="col-lg-8"><div class="video-card" data-video><div class="media-art" data-tile="camera" data-c="2" data-big="1"></div><span class="play"><svg class="i"><use href="#ic-play"/></svg></span></div></div>
+          <div class="col-lg-4">
+            <ul class="list-x">
+              <li data-video style="cursor:pointer"><span class="ico-badge"><svg class="i"><use href="#ic-play"/></svg></span><div><b data-i18n="vd1">Ümid Yeri haqqında</b><small>03:24</small></div></li>
+              <li data-video style="cursor:pointer"><span class="ico-badge"><svg class="i"><use href="#ic-play"/></svg></span><div><b data-i18n="vd2">Bir günümüz</b><small>05:10</small></div></li>
+              <li data-video style="cursor:pointer"><span class="ico-badge"><svg class="i"><use href="#ic-play"/></svg></span><div><b data-i18n="vd3">Uşaqların səsi</b><small>02:48</small></div></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <!-- Mətbuat -->
+      <div class="tab-pane fade" id="m-press">
+        <div class="row g-4">
+          <div class="col-lg-6"><h3 class="h5 mb-3" data-i18n="media.int">Müsahibələr</h3>
+            <ul class="list-x">
+              <li><span class="ico-badge"><svg class="i"><use href="#ic-mic"/></svg></span><div><b data-i18n="in1">Sığınacaqda həyat: müsahibə</b><small data-i18n="in1s">TV / Radio</small></div></li>
+              <li><span class="ico-badge"><svg class="i"><use href="#ic-mic"/></svg></span><div><b data-i18n="in2">Uşaq hüquqları haqqında söhbət</b><small data-i18n="in2s">Onlayn media</small></div></li>
+            </ul></div>
+          <div class="col-lg-6"><h3 class="h5 mb-3" data-i18n="media.pr">Mətbuatda “Ümid Yeri”</h3>
+            <ul class="list-x">
+              <li><span class="ico-badge"><svg class="i"><use href="#ic-news"/></svg></span><div><b data-i18n="pr_a">Xeyriyyə layihəsi haqqında yazı</b><small data-i18n="pr_as">Qəzet</small></div></li>
+              <li><span class="ico-badge"><svg class="i"><use href="#ic-news"/></svg></span><div><b data-i18n="pr_b">Könüllülər və uşaqlar</b><small data-i18n="pr_bs">Xəbər portalı</small></div></li>
+            </ul></div>
+        </div>
+      </div>
+      <!-- Nəşrlər -->
+      <div class="tab-pane fade" id="m-pub">
+        <div class="row g-3">
+          <div class="col-md-6"><a href="#" class="report" data-soon><span class="ico-badge"><svg class="i"><use href="#ic-file"/></svg></span><div><b data-i18n="pb1">Təşkilatın təqdimatı</b><br><small>PDF</small></div><svg class="i dl"><use href="#ic-download"/></svg></a></div>
+          <div class="col-md-6"><a href="#" class="report" data-soon><span class="ico-badge"><svg class="i"><use href="#ic-file"/></svg></span><div><b data-i18n="pb2">Uşaq hüquqları üzrə bukelt</b><br><small>PDF</small></div><svg class="i dl"><use href="#ic-download"/></svg></a></div>
+          <div class="col-md-6"><a href="#" class="report" data-soon><span class="ico-badge"><svg class="i"><use href="#ic-file"/></svg></span><div><b data-i18n="pb3">İllik hesabat</b><br><small>PDF</small></div><svg class="i dl"><use href="#ic-download"/></svg></a></div>
+          <div class="col-md-6"><a href="#" class="report" data-soon><span class="ico-badge"><svg class="i"><use href="#ic-file"/></svg></span><div><b data-i18n="pb4">Maliyyə hesabatı</b><br><small>PDF</small></div><svg class="i dl"><use href="#ic-download"/></svg></a></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== SƏRBƏST RUBRİKALAR ===================== -->
+<section class="section" id="rubrics">
+  <div class="container">
+    <div class="d-flex justify-content-between align-items-end flex-wrap gap-3 mb-4 reveal">
+      <div class="sec-head left mb-0"><span class="kicker" data-i18n="rub.k">Səs və fikirlər</span><h2 class="mb-0" data-i18n="nav.rubrics">Sərbəst rubrikalar</h2></div>
+    </div>
+    <div class="row g-3 row-cols-2 row-cols-md-4 rubric-row justify-content-center">
+      <div class="col reveal"><a href="#" class="card-x rubric" data-soon><span class="ico-badge"><svg class="i"><use href="#ic-heart"/></svg></span><h3 data-i18n="r1">Ana sözü</h3></a></div>
+      <div class="col reveal d1"><a href="#" class="card-x rubric" data-soon><span class="ico-badge"><svg class="i"><use href="#ic-shield"/></svg></span><h3 data-i18n="r2">Sosial işçi köşəsi</h3></a></div>
+      <div class="col reveal d2"><a href="#" class="card-x rubric" data-soon><span class="ico-badge"><svg class="i"><use href="#ic-bulb"/></svg></span><h3 data-i18n="r3">Psixoloq köşəsi</h3></a></div>
+      <div class="col reveal d3"><a href="#" class="card-x rubric" data-soon><span class="ico-badge"><svg class="i"><use href="#ic-book"/></svg></span><h3 data-i18n="r4">Pedaqoq köşəsi</h3></a></div>
+      <div class="col reveal d1"><a href="#" class="card-x rubric" data-soon><span class="ico-badge"><svg class="i"><use href="#ic-star"/></svg></span><h3 data-i18n="r5">Uşaqların səsi</h3></a></div>
+      <div class="col reveal d2"><a href="#" class="card-x rubric" data-soon><span class="ico-badge"><svg class="i"><use href="#ic-sprout"/></svg></span><h3 data-i18n="r6">Həyat hekayələri</h3></a></div>
+      <div class="col reveal d3"><a href="#" class="card-x rubric" data-soon><span class="ico-badge"><svg class="i"><use href="#ic-mega"/></svg></span><h3 data-i18n="r7">Cəmiyyətə açıq söz</h3></a></div>
+    </div>
+
+    <!-- Həyat hekayələri karuseli -->
+    <div class="stories mt-5 reveal">
+      <div id="storyCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="7000">
+        <div class="carousel-inner">
+          <div class="carousel-item active"><div class="story"><svg class="i i-quote"><use href="#ic-quote"/></svg><p data-i18n="s1">Burada ilk dəfə evdə olduğumu hiss etdim. İndi böyüyüb başqa uşaqlara kömək etmək istəyirəm.</p><div class="who"><span data-i18n="s1w">Məzun</span><small data-i18n="s1s">Həyat hekayəsi</small></div></div></div>
+          <div class="carousel-item"><div class="story"><svg class="i i-quote"><use href="#ic-quote"/></svg><p data-i18n="s2">Könüllü olmaq həyatımın ən mənalı qərarı oldu. Hər görüşdə uşaqlardan nə qədər çox şey öyrəndiyimi anlayıram.</p><div class="who"><span data-i18n="s2w">Könüllü</span><small data-i18n="s2s">Komanda üzvü</small></div></div></div>
+          <div class="carousel-item"><div class="story"><svg class="i i-quote"><use href="#ic-quote"/></svg><p data-i18n="s3">Uşağımın yenidən gülümsədiyini görəndə bildim ki, bu işin hər addımı dəyər.</p><div class="who"><span data-i18n="s3w">Valideyn</span><small data-i18n="s3s">Ana sözü</small></div></div></div>
+        </div>
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#storyCarousel" data-bs-slide-to="0" class="active" aria-label="1"></button>
+          <button type="button" data-bs-target="#storyCarousel" data-bs-slide-to="1" aria-label="2"></button>
+          <button type="button" data-bs-target="#storyCarousel" data-bs-slide-to="2" aria-label="3"></button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== İANƏ ===================== -->
+<section class="section donate" id="donate">
+  <div class="container">
+    <div class="row g-4 g-lg-5 align-items-center">
+      <div class="col-lg-6 reveal">
+        <div class="sec-head left mb-4">
+          <span class="kicker" data-i18n="don.k">Onlayn ianə</span>
+          <h2 data-i18n="don.h">Bir ianə – bir uşağın gələcəyi</h2>
+          <p data-i18n="don.p">Bank kartı ilə birdəfəlik və ya aylıq ianə edin. Hər manat uşaqların qayğısına, təhsilinə və inkişafına yönəldilir.</p>
+        </div>
+        <ul class="check-list">
+          <li><svg class="i"><use href="#ic-check"/></svg><span data-i18n="don.l1">Məbləği özünüz seçirsiniz</span></li>
+          <li><svg class="i"><use href="#ic-check"/></svg><span data-i18n="don.l2">Təhlükəsiz ödəniş və şəxsi məlumatların qorunması</span></li>
+          <li><svg class="i"><use href="#ic-check"/></svg><span data-i18n="don.l3">Aylıq hesabatlarla şəffaf istifadə</span></li>
+        </ul>
+        <svg class="d-none d-lg-block mt-4 float slow" width="260" viewBox="0 0 260 150" aria-hidden="true">
+          <g style="--skin:#f0bf98;--hair:#4a2f23;--body:#b3394a;--legs:#6d4b6e"><use href="#kid" x="10" y="20" width="60" height="130"/></g>
+          <g style="--skin:#e8b088;--hair:#2e2220;--body:#f2c9cf;--legs:#6d4b6e"><use href="#kid" x="80" y="6" width="68" height="144"/></g>
+          <g style="--skin:#f5c8a4;--hair:#8a5a32;--body:#8e2b3a;--legs:#5a4a5e"><use href="#kid" x="158" y="26" width="56" height="124"/></g>
+        </svg>
+      </div>
+      <div class="col-lg-6 reveal d1">
+        <form class="donate-box needs-validation" id="donateForm" novalidate>
+          <div class="seg" role="group"><button type="button" class="active" data-freq="once" data-i18n="don.once">Birdəfəlik</button><button type="button" data-freq="month" data-i18n="don.month">Aylıq</button></div>
+          <div class="amounts" id="amounts">
+            <button type="button" class="amount" data-v="10">10&nbsp;AZN</button>
+            <button type="button" class="amount active" data-v="25">25&nbsp;AZN</button>
+            <button type="button" class="amount" data-v="50">50&nbsp;AZN</button>
+            <button type="button" class="amount" data-v="100">100&nbsp;AZN</button>
+          </div>
+          <div class="input-group mb-3">
+            <input type="number" min="1" step="1" class="form-control" id="customAmount" value="25" required aria-label="Amount">
+            <span class="input-group-text fw-bold">AZN</span>
+          </div>
+          <div class="impact"><svg class="i i-fill"><use href="#ic-heart"/></svg><span id="impactText"></span></div>
+          <div class="row g-3 mb-3">
+            <div class="col-sm-6"><label class="form-label" for="dName" data-i18n="f.name">Ad, soyad</label><input class="form-control" id="dName" required></div>
+            <div class="col-sm-6"><label class="form-label" for="dEmail">E-mail</label><input type="email" class="form-control" id="dEmail" required></div>
+          </div>
+          <button class="btn btn-red btn-lg w-100" type="submit"><svg class="i i-fill"><use href="#ic-heart"/></svg> <span data-i18n="don.btn">İanə et</span> · <span id="donSum">25&nbsp;AZN</span></button>
+          <div class="secure"><svg class="i"><use href="#ic-lock"/></svg><span data-i18n="don.secure">Ödənişlər təhlükəsiz şəkildə həyata keçirilir</span></div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== MAĞAZA ===================== -->
+<section class="section" id="shop">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="kicker" data-i18n="shop.k">Onlayn mağaza</span>
+      <h2 data-i18n="shop.h">Alış-veriş et, dəstək ol</h2>
+      <p data-i18n="shop.p">Uşaqların əl işləri, suvenirlər və xeyriyyə məhsulları. Gəlirin hamısı uşaqlara yönəldilir.</p>
+    </div>
+    <div class="row g-4" id="shopGrid"></div>
+  </div>
+</section>
+
+<!-- ===================== BİRLİKDƏ OL ===================== -->
+<section class="section alt" id="join">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="kicker" data-i18n="join.k">Birlikdə ol</span>
+      <h2 data-i18n="join.h">Bizə qoşul</h2>
+      <p data-i18n="join.p">Dəstək kartı al, könüllü ol və ya tərəfdaşlıq təklifini göndər.</p>
+    </div>
+    <ul class="nav nav-pills-x justify-content-center mb-4" id="joinTabs">
+      <li><button class="nav-link active" data-bs-toggle="pill" data-bs-target="#join-card" type="button" data-i18n="join.t1">Ümid Yeri Dostu</button></li>
+      <li><button class="nav-link" data-bs-toggle="pill" data-bs-target="#join-vol" type="button" data-i18n="join.t2">Könüllü ol</button></li>
+      <li><button class="nav-link" data-bs-toggle="pill" data-bs-target="#join-partner" type="button" data-i18n="join.t3">Tərəfdaşlıq</button></li>
+    </ul>
+    <div class="tab-content">
+      <div class="tab-pane fade show active" id="join-card">
+        <div class="card-x join-card"><div class="row g-4 align-items-center">
+          <div class="col-lg-5"><div class="support-card">
+            <span class="chip-sm" data-i18n="card.k">Dəstək kartı</span>
+            <h4 data-i18n="card.t">Mən Ümid Yeri Dostuyam</h4>
+            <svg class="i i-fill" style="position:absolute;right:1.4rem;bottom:1.2rem;width:3rem;height:3rem;opacity:.9;z-index:2"><use href="#ic-heart"/></svg>
+            <svg viewBox="0 0 120 92" style="position:absolute;left:1.4rem;bottom:1.2rem;height:54px;color:#fff;opacity:.9"><use href="#logo"/></svg>
+          </div></div>
+          <div class="col-lg-7"><form class="needs-validation form-join" novalidate data-msg="ok1">
+            <div class="row g-3">
+              <div class="col-sm-6"><label class="form-label" data-i18n="f.name">Ad, soyad</label><input class="form-control" required></div>
+              <div class="col-sm-6"><label class="form-label" data-i18n="f.phone">Telefon</label><input type="tel" class="form-control" required></div>
+              <div class="col-12"><label class="form-label">E-mail</label><input type="email" class="form-control" required></div>
+              <div class="col-12"><button class="btn btn-red" type="submit"><span data-i18n="card.btn">Kartı əldə et</span> <svg class="i i-arrow"><use href="#ic-arrow"/></svg></button></div>
+            </div></form></div>
+        </div></div>
+      </div>
+      <div class="tab-pane fade" id="join-vol">
+        <div class="card-x join-card"><form class="needs-validation form-join" novalidate data-msg="ok1"><div class="row g-3">
+          <div class="col-md-6"><label class="form-label" data-i18n="f.name">Ad, soyad</label><input class="form-control" required></div>
+          <div class="col-md-6"><label class="form-label" data-i18n="f.phone">Telefon</label><input type="tel" class="form-control" required></div>
+          <div class="col-md-6"><label class="form-label">E-mail</label><input type="email" class="form-control" required></div>
+          <div class="col-md-6"><label class="form-label" data-i18n="f.area">Maraq sahəsi</label><select class="form-select"><option data-i18n="ar1">Təhsil və dərslər</option><option data-i18n="ar2">Yaradıcılıq və idman</option><option data-i18n="ar3">Tədbirlərin təşkili</option><option data-i18n="ar4">Media və kommunikasiya</option></select></div>
+          <div class="col-12"><label class="form-label" data-i18n="f.about">Özünüz haqqında</label><textarea class="form-control" rows="3"></textarea></div>
+          <div class="col-12"><button class="btn btn-red" type="submit"><span data-i18n="f.send">Göndər</span> <svg class="i i-arrow"><use href="#ic-arrow"/></svg></button></div>
+        </div></form></div>
+      </div>
+      <div class="tab-pane fade" id="join-partner">
+        <div class="card-x join-card"><form class="needs-validation form-join" novalidate data-msg="ok1"><div class="row g-3">
+          <div class="col-md-6"><label class="form-label" data-i18n="f.org">Təşkilat / şirkət</label><input class="form-control" required></div>
+          <div class="col-md-6"><label class="form-label" data-i18n="f.contact">Əlaqə şəxsi</label><input class="form-control" required></div>
+          <div class="col-md-6"><label class="form-label">E-mail</label><input type="email" class="form-control" required></div>
+          <div class="col-md-6"><label class="form-label" data-i18n="f.phone">Telefon</label><input type="tel" class="form-control" required></div>
+          <div class="col-12"><label class="form-label" data-i18n="f.offer">Əməkdaşlıq təklifi</label><textarea class="form-control" rows="3" required></textarea></div>
+          <div class="col-12"><button class="btn btn-red" type="submit"><span data-i18n="f.send">Göndər</span> <svg class="i i-arrow"><use href="#ic-arrow"/></svg></button></div>
+        </div></form></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== ƏLAQƏ ===================== -->
+<section class="section" id="contact">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="kicker" data-i18n="nav.contact">Əlaqə</span>
+      <h2 data-i18n="c.h">Bizimlə əlaqə saxlayın</h2>
+      <p data-i18n="c.p">Sualınız, təklifiniz və ya müraciətiniz varsa, yazın – tezliklə cavab verəcəyik.</p>
+    </div>
+    <div class="row g-4">
+      <div class="col-lg-5 reveal">
+        <div class="contact-info card-x p-4">
+          <div class="item"><span class="ico-badge"><svg class="i"><use href="#ic-phone"/></svg></span><div><b data-i18n="c.ph">Telefon</b><a href="tel:+994120000000">+994 12 000 00 00</a></div></div>
+          <div class="item"><span class="ico-badge"><svg class="i"><use href="#ic-mail"/></svg></span><div><b>E-mail</b><a href="mailto:info@umidyeri.az">info@umidyeri.az</a></div></div>
+          <div class="item"><span class="ico-badge"><svg class="i"><use href="#ic-pin"/></svg></span><div><b data-i18n="c.ad">Ünvan</b><span data-i18n="c.adv">Bakı, Azərbaycan</span></div></div>
+          <div class="social-mini mt-2">
+            <a href="#" aria-label="Facebook"><svg class="i"><use href="#ic-fb"/></svg></a>
+            <a href="#" aria-label="Instagram"><svg class="i"><use href="#ic-ig"/></svg></a>
+            <a href="#" aria-label="YouTube"><svg class="i"><use href="#ic-yt"/></svg></a>
+            <a href="#" aria-label="TikTok"><svg class="i"><use href="#ic-tt"/></svg></a>
+          </div>
+          <div class="map-box"><iframe title="Map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.openstreetmap.org/export/embed.html?bbox=49.78%2C40.35%2C49.95%2C40.44&amp;layer=mapnik"></iframe></div>
+        </div>
+      </div>
+      <div class="col-lg-7 reveal d1">
+        <form class="card-x p-4 needs-validation form-join" id="contactForm" novalidate data-msg="ok2">
+          <div class="row g-3">
+            <div class="col-md-6"><label class="form-label" data-i18n="f.name">Ad, soyad</label><input class="form-control" required></div>
+            <div class="col-md-6"><label class="form-label">E-mail</label><input type="email" class="form-control" required></div>
+            <div class="col-12"><label class="form-label" data-i18n="f.subject">Mövzu</label><select class="form-select"><option data-i18n="sb1">Ümumi sual</option><option data-i18n="sb2">Müraciət</option><option data-i18n="sb3">Media sorğusu</option><option data-i18n="sb4">Digər</option></select></div>
+            <div class="col-12"><label class="form-label" data-i18n="f.msg">Mesaj</label><textarea class="form-control" rows="6" required></textarea></div>
+            <div class="col-12"><button class="btn btn-red btn-lg" type="submit"><svg class="i"><use href="#ic-mail"/></svg> <span data-i18n="f.send">Göndər</span></button></div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="footer" style="margin-top:5rem">
+  <div class="container">
+    <div class="newsletter reveal">
+      <div class="row align-items-center g-3">
+        <div class="col-lg-6"><h3 data-i18n="nl.h">Yeniliklərdən xəbərdar olun</h3><p data-i18n="nl.p">Tədbirlər, layihələr və xəbərlər birbaşa e-poçtunuza.</p></div>
+        <div class="col-lg-6"><form class="nl-form" id="nlForm" novalidate><input type="email" required placeholder="E-mail" id="nlEmail" aria-label="E-mail"><button class="btn btn-red" type="submit"><span data-i18n="nl.b">Abunə ol</span> <svg class="i i-arrow"><use href="#ic-arrow"/></svg></button></form></div>
+      </div>
+    </div>
+    <div class="footer-main">
+      <div class="row g-4 g-lg-5">
+        <div class="col-lg-4">
+          <a class="brand mb-3" href="#home"><svg viewBox="0 0 120 92" style="color:#fff"><use href="#logo"/></svg><span class="brand-text"><b>Ümid Yeri</b><small data-i18n="tagline">Hər uşağın gələcəyə açılan qapısı</small></span></a>
+          <p data-i18n="ft.p">Uşaqların təhlükəsizliyi, inkişafı və xoşbəxt gələcəyi üçün çalışırıq.</p>
+          <div class="social-mini mt-3">
+            <a href="#" aria-label="Facebook"><svg class="i"><use href="#ic-fb"/></svg></a>
+            <a href="#" aria-label="Instagram"><svg class="i"><use href="#ic-ig"/></svg></a>
+            <a href="#" aria-label="YouTube"><svg class="i"><use href="#ic-yt"/></svg></a>
+            <a href="#" aria-label="TikTok"><svg class="i"><use href="#ic-tt"/></svg></a>
+          </div>
+        </div>
+        <div class="col-6 col-lg-2"><h5 data-i18n="ft.nav">Naviqasiya</h5><ul>
+          <li><a href="#about" data-i18n="nav.about">Haqqımızda</a></li><li><a href="#activities" data-i18n="nav.activities">Fəaliyyətimiz</a></li><li><a href="#projects" data-i18n="nav.projects">Layihələrimiz</a></li><li><a href="#results" data-i18n="nav.results">Nəticələrimiz</a></li><li><a href="#partners" data-i18n="nav.partners">Tərəfdaşlarımız</a></li></ul></div>
+        <div class="col-6 col-lg-2"><h5 data-i18n="ft.help">Dəstək</h5><ul>
+          <li><a href="#donate" data-i18n="don.k">Onlayn ianə</a></li><li><a href="#shop" data-i18n="shop.k">Onlayn mağaza</a></li><li><a href="#join" data-jointab="join-vol" data-i18n="join.t2">Könüllü ol</a></li><li><a href="#join" data-jointab="join-card" data-i18n="join.t1">Ümid Yeri Dostu</a></li></ul></div>
+        <div class="col-lg-4"><h5 data-i18n="nav.contact">Əlaqə</h5><ul>
+          <li><svg class="i"><use href="#ic-phone"/></svg> <a href="tel:+994120000000">+994 12 000 00 00</a></li>
+          <li><svg class="i"><use href="#ic-mail"/></svg> <a href="mailto:info@umidyeri.az">info@umidyeri.az</a></li>
+          <li><svg class="i"><use href="#ic-pin"/></svg> <span data-i18n="c.adv">Bakı, Azərbaycan</span></li></ul></div>
+      </div>
+    </div>
+    <div class="footer-bottom d-flex flex-wrap justify-content-between gap-2">
+      <span>© 2026 Ümid Yeri. <span data-i18n="ft.rights">Bütün hüquqlar qorunur.</span></span>
+      <span><a href="#about" data-tabgo="tab-legal" data-i18n="lg3">Məxfilik siyasəti</a></span>
+    </div>
+  </div>
+</footer>
+
+<!-- ===================== MODALLAR ===================== -->
+<div class="modal fade search-modal" id="searchModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-lg"><div class="modal-content">
+    <div class="search-input"><svg class="i" style="color:var(--red)"><use href="#ic-search"/></svg><input id="searchInput" type="search" autocomplete="off" placeholder="Axtar…" aria-label="Search"><button class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button></div>
+    <div class="search-results" id="searchResults"></div>
+  </div></div>
+</div>
+
+<div class="modal fade lightbox" id="lightbox" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-lg"><div class="modal-content"><div class="art" id="lightArt"></div></div></div>
+</div>
+
+<div class="offcanvas offcanvas-end" tabindex="-1" id="cartCanvas" aria-labelledby="cartTitle">
+  <div class="offcanvas-header"><h5 class="offcanvas-title" id="cartTitle" data-i18n="cart.t">Səbət</h5><button class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button></div>
+  <div class="offcanvas-body d-flex flex-column">
+    <div id="cartItems" class="flex-grow-1"></div>
+    <div class="border-top pt-3">
+      <div class="d-flex justify-content-between fw-bold fs-5 mb-3"><span data-i18n="cart.sum">Cəmi</span><span id="cartTotal">0&nbsp;AZN</span></div>
+      <button class="btn btn-red w-100" id="checkoutBtn" type="button"><span data-i18n="cart.ok">Sifarişi rəsmiləşdir</span></button>
+    </div>
+  </div>
+</div>
+
+<div class="toast-container position-fixed bottom-0 start-0 p-3" style="z-index:2000">
+  <div id="toast" class="toast toast-red align-items-center" role="status" aria-live="polite" aria-atomic="true">
+    <div class="d-flex"><div class="toast-body fw-semibold" id="toastMsg"></div><button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Close"></button></div>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" aria-label="Top"><svg class="i"><use href="#ic-up"/></svg></button>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
